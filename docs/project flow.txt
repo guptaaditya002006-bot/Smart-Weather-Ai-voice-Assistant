@@ -1,0 +1,30 @@
+JSON - JSON is used to stroe and exchange data between your application(source code) and API server.
+API sends DATA in JSON 
+JSON is used in:
+      FRONTEND- BACKEND
+      Client - server
+      App - Database4 
+      API - Program
+
+
+{
+  "files.exclude": {                        --start of File-hiding rules 
+    "**/__pycache__": true,                 --Hide all Python cache folders everywhere
+    "**/venv": true                         --Hide virtual environment folder
+  } 
+}
+
+
+Weather.py --
+
+format_time() ✅
+
+get_weather() ✅
+
+get_air_quality() ✅
+
+API calls, error handling, data extraction ✅
+
+👉 Ye file ka role hai:
+
+“Data lana, process karna, aur return karna”.
